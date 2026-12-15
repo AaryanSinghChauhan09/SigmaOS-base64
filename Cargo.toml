@@ -1,0 +1,24 @@
+[package]
+name = "sigmaos-base64"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "base64(1)-compatible RFC 4648 base64 encoder/decoder"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_base64"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "base64"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+pretty_assertions = "1.4"

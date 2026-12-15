@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-base64"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "base64(1)-compatible RFC 4648 base64 encoder/decoder"
+upstream = []
+
+[contract]
+provides = ["base64"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"

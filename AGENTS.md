@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - base64(1)-compatible RFC 4648 base64 encoder/decoder
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-base64-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.

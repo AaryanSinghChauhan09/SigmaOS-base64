@@ -1,6 +1,6 @@
 ---
 name: sigmaos-base64-maintenance
-description: Maintain SigmaOS-base64 (system): base64(1)-compatible RFC 4648 base64 encoder/decoder
+description: "Maintain SigmaOS-base64 (system): base64(1)-compatible RFC 4648 base64 encoder/decoder"
 ---
 
 # SigmaOS-base64 Maintenance & Parity Skill

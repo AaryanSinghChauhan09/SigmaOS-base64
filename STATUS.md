@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  base64
+- Provides:  `base64`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 

@@ -6,6 +6,7 @@ rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "base64(1)-compatible RFC 4648 base64 encoder/decoder"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-base64"
 publish = false
 
 [lib]
